@@ -1,0 +1,168 @@
+
+\subsection{NVE} %----------------------------------------------------------------------------------------------------------------------------
+\begin{frame}{Simulazione NVE}
+            
+\begin{columns}[c]        
+	% Colonna Sinistra: Testo
+	\begin{column}{0.48\textwidth}
+		
+		\centering
+		\includegraphics[scale=0.15]{./invnobg/andamento_energia_nve_testdata.png}
+		
+		Andamento temporale di temperatura ed energia
+		
+	\end{column}
+	% Colonna Destra: Due immagini incolonnate
+	\begin{column}{0.48\textwidth}
+		
+		\centering
+		\includegraphics[scale=0.17]{./invnobg/andamento_forze_totali_blocchi_nve_testdata.png}	
+		
+		Analisi delle forze, divise per componenti e totale	
+		
+	\end{column}
+\end{columns}
+            
+
+\end{frame}
+
+
+
+\subsection{NVE: Analisi} %-------------------------------------------------------------------------------------------------------------------
+\begin{frame}{Simulazione NVE: analisi}
+
+\begin{columns}[c]        
+	% Colonna Sinistra: Testo
+	\begin{column}{0.33\textwidth}
+		
+		Analizziamo i valori di distanza tra i primi vicini
+		
+		\vspace{10pt}
+		
+		Set di dati simulato con GAP (alto) e set di dati di training (basso)
+		
+		\vspace{12pt}
+		
+		Si nota una differenza tra i due picchi per le posizioni e nella forma per la parte relativa alle forze
+		
+		
+	\end{column}
+		
+	\begin{column}{0.33\textwidth}
+		
+		\includegraphics[scale=0.20]{./invnobg/histo_distanze_nve_testdata.png}
+		\vspace{0.2em} % Spazio verticale tra le due immagini
+		\includegraphics[scale=0.20]{./invnobg/histo_distanze_qe_traindata.png}
+		
+	\end{column}
+	% Colonna Destra: Due immagini incolonnate
+	\begin{column}{0.33\textwidth}
+		
+		\centering
+		Relazione forza-distanza
+		
+		\includegraphics[scale=0.17]{./invnobg/andamento_forze_totali_distanza_nve_testdata.png}		
+		\vspace{0.2em} % Spazio verticale tra le due immagini		
+		\includegraphics[scale=0.17]{./invnobg/andamento_forze_totali_distanza_qe_traindata.png}
+		
+	\end{column}
+\end{columns}
+
+\end{frame}
+
+
+\subsection{ZBL} %--------------------------------------------------------------------------------------------------------------------------
+
+
+\begin{frame}{ZBL: risultati}
+    \begin{columns}[c]        
+        % Colonna Sinistra: Testo
+        \begin{column}{0.48\textwidth}
+        
+        Guardiamo direttamente ai risultati di forza e distanza e analizziamo successivamente le componenti di forza che ritroviamo.
+        
+        \vspace{0.6em}
+        
+        \centering
+        \includegraphics[scale=0.2]{./invnobg/confronto_forze_vs_distanza_minima_zbl.png}
+        
+        \end{column}
+        % Colonna Destra: Due immagini incolonnate
+        \begin{column}{0.48\textwidth}
+        
+            \centering
+            \includegraphics[scale=0.25]{./invnobg/histo_distanze_zbl.png}
+            
+            \vspace{0.2em} % Spazio verticale tra le due immagini
+            
+            \includegraphics[scale=0.2]{./invnobg/andamento_forze_totali_distanza_zbl.png}
+            
+        \end{column}
+    \end{columns}
+\end{frame}
+
+
+\subsection{Algoritmo Metropolis} %----------------------------------------------------------------------------------------------------------
+
+
+\begin{frame}{Algoritmo di Metropolis: risultati}
+	
+\begin{columns}[c]        
+	% Colonna Sinistra: Testo
+	\begin{column}{0.48\textwidth}
+		
+		\centering
+		\includegraphics[scale=0.3]{./invnobg/andamento_energia_montecarlo.png}
+		
+		Andamento temporale dei valori di energia
+		
+	\end{column}
+	% Colonna Destra: Due immagini incolonnate
+	\begin{column}{0.48\textwidth}
+		
+		\centering
+		\includegraphics[scale=0.17]{./invnobg/andamento_forze_totali_blocchi_montecarlo.png}
+		
+		Analisi delle forze, per componenti e totale
+		
+	\end{column}
+\end{columns}
+
+\end{frame}
+
+\begin{frame}{Algoritmo di Metropolis: risultati}
+	
+	\begin{columns}[c]        
+		% Colonna Sinistra: Testo
+		\begin{column}{0.48\textwidth}
+			
+			\centering
+			\includegraphics[scale=0.3]{./invnobg/histo_distanze_montecarlo.png}
+			
+			Distanza tra i primi vicini
+			
+		\end{column}
+		% Colonna Destra: Due immagini incolonnate
+		\begin{column}{0.48\textwidth}
+			
+			\centering
+			\includegraphics[scale=0.3]{./invnobg/andamento_forze_totali_distanza_montecarlo.png}
+			
+			Relazione forze-distanza		
+			
+		\end{column}
+		
+	\end{columns}
+	
+	\vspace{10pt}
+	\centering
+	Dove è stato eliminato il problema sulle distanze riscontrato per la simulazione NVE
+	
+\end{frame}
+
+
+
+
+
+
+

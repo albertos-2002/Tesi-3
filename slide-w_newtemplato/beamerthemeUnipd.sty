@@ -236,21 +236,25 @@
 
 %% --- Personalizzazione Indice (TOC) dinamico con linee per sezioni e sottosezioni ---
 \setbeamertemplate{section in toc}{%
+  \vspace{1.6em}% Spazio extra prima di una nuova sezione/capitolo
   \par\noindent
   \makebox[\linewidth][s]{\inserttocsectionnumber.\hspace{0.5em}\inserttocsection \hfill}%
-  \par\vspace{0.15em}%
+  \par\vspace{0.05em}%
   {\color{darker_red}\rule{\linewidth}{0.4pt}}%
-  \vspace{0.4em}%
+  \vspace{0.15em}%
 }
 
 \setbeamertemplate{subsection in toc}{%
   \par\noindent
-  \hspace*{1.5em}% Rientro per le sottosezioni
+  \hspace*{2.0em}% Rientro per le sottosezioni
   \makebox[\dimexpr\linewidth-1.5em\relax][s]{\inserttocsubsection \hfill}%
   \par\vspace{0.15em}%
-  {\color{darker_red!80}\rule{\dimexpr\linewidth-1.5em\relax}{0.4pt}}%
+%  {\color{darker_red!80}\rule{\dimexpr\linewidth-1.5em\relax}{0.4pt}}%
   \vspace{0.3em}%
 }
+%% --- Numerazione e dimensione per le sottosezioni nell'indice ---
+\setbeamertemplate{subsection in toc}[subsections numbered]
+\setbeamerfont{subsection in toc}{size=\small}
 
 \setbeamercolor{section in toc}{fg=nice_text}
 \setbeamercolor{subsection in toc}{fg=nice_text}

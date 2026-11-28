@@ -95,7 +95,7 @@
 	\begin{column}{0.33\textwidth}
 		QE associa ad ogni configurazione un valore di energia totale ($E_f$)
 		
-		Questi valori sono usati per addestrate il potenziale GAP
+		Questi valori sono usati per addestrare il potenziale GAP
 		
 		Si usa poi il potenziale per determinare l'energia in una nuova configurazione supponendo che: 
 		
@@ -144,7 +144,7 @@
 
 \begin{frame}{Addestramento (Applicazione)}
 	\begin{columns}[c]
-		\begin{column}{0.48\textwidth}
+		\begin{column}{0.50\textwidth}
 			
 			Nel contesto del training $x \rightarrow p_i$ l'ambiente SOAP ed $E \rightarrow E_i(p_i)$
 			
@@ -155,13 +155,13 @@
 				E_{f,i}^{(GAP)} = \sum_{m \in D} c_m K(p_i, q_m)
 			\end{equation}
 			
-			con $K(p_i, q_m)$ funzione di kernel e $c_m$ sono i pesi del modello.
+			con $K(p_i, q_m)$ funzione di kernel, $c_m$ sono i pesi del modello e $D$ è l'insieme di addestramento.
 			
 			I dati di training sono usati come vincolo per determinare i pesi di addestramento.
 			
 		\end{column}
 		
-		\begin{column}{0.48\textwidth}
+		\begin{column}{0.44\textwidth}
 			
 		\end{column}
 	\end{columns}

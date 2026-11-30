@@ -4,7 +4,7 @@ In questo lavoro ci proponiano di utilizzare dati provenienti da Quantum Espress
 
 Come materiale da simulare si è usata la tantala, materiale di attuale interesse per la costruzione di interferometri
 
-In particolare come descrittore per il materiale utilizzeremo SOAP e come ml potential un GAP
+In particolare come descrittore per il materiale utilizzeremo SOAP e come ML potential un GAP
 
 SLIDE 03 ------------------------------------------
 
@@ -15,14 +15,14 @@ il processo di SOAP ci permette di descrivere un materiale in modo che essa sia 
 - generazione mappa di densità
 
 partiamo suddividendo la struttura in gruppi basati sul numero atomico e per ognuno di questi applicheremo la stessa procedura
-**scegliamo un atomo come centro**, fissiamo un raggio di cut off, ovvero un limite superiore all'interazione a distanza e associamo angli atomi presenti all interno di questo raggio un picco gaussiano come descritto in eq1, 
+**scegliamo un atomo come centro**, fissiamo un raggio di cut off, ovvero un limite superiore all'interazione a distanza e associamo agli atomi presenti all interno di questo raggio un picco gaussiano come descritto in eq1, 
 in questo modo passiamo da una descrizione discreta ad una descrizione continua
 questo processo viene ripetuto per ogni atomo presente nel gruppo, associando in questo modo ad ognuno di esse una descrizione continua del suo immediato intorno
 soap è infatti un descrittore locale
 
-importante è notare che ci siamo resi invarianti per traslazioni del sistema in qunato stiamo adoperando solo posizioni relative
+importante è notare che ci siamo resi invarianti per traslazioni del sistema in quanto stiamo adoperando solo posizioni relative
 
-si procede poi a sommare le varie singole mappe per z fissato, in questo modo rendiamo la descrizione indipendente per scambio di atomi uguali - sempre all interno del raggio di cut of
+si procede poi a sommare le varie singole mappe per z fissato, in questo modo rendiamo la descrizione indipendente per scambio di atomi uguali - sempre all interno del raggio di cut-off
 
 nella figura possiamo vedere nel pannello a sinistra una rappresentazione del primo step, mentre nel pannello di destra vedimo il risultato della somma finale
 
@@ -47,7 +47,7 @@ nel caso siano presenti diversi z questo ci permette inoltre di introdurre "dell
 
 nel nostro caso otteniamo alla fine tre power spectrum che verranno concatenati tra loro
 
-il riusltato è che ogni singolo amoto del nostro sistema possiede adesso una descrizione locale del suo ambiente circostante, invariante per simmetrie fisiche e che tiene conto della presenza e disposizone delle varie specie chimiche presenti
+il riusltato è che ogni singolo atomo del nostro sistema possiede adesso una descrizione locale del suo ambiente circostante, invariante per simmetrie fisiche e che tiene conto della presenza e disposizone delle varie specie chimiche presenti
 
 SLIDE 05 ------------------------------------------
 
@@ -73,7 +73,7 @@ applicando questo al contesto del materiale in esame, il descrittore soap e l'en
 fissata una particolare configurazione (f), l'energia di ogni singolo atomo (E_i) è data in eq7 da una serie di coefficienti 
 (chiamati i pesi del modello) 
 che vengono determinati durante  l'addestramento
-che vengono scalati dalla funzione di kernerl che si occupa di confrontare l'abiente dell atomo (i) con tutti queli visti nella fase di training (m) 
+che vengono scalati dalla funzione di kernerl che si occupa di confrontare l'abiente dell atomo (i) con tutti quelli visti nella fase di training (m) 
 
 i dati di quantum Espresso vengono utilizzati come vincoli - nella fase di addestramento - per determinare i pesi del modello
 
@@ -105,7 +105,7 @@ generiamo un nuovo stato tramite una perturbazione del precedente (muoviamo uno 
 calcoliamo la variazione energetica
 e definiamo la probabilità di accettazione
 
-si genera infine un numero casuale - se questo è minore della probabilità di accettazione del nuovo stato accettiamo la configuraizone e passiamo a questa, altrimenti rimaniamo in quella attuale e procediamo con una nuova perturabazione
+si genera infine un numero casuale - se questo è minore della probabilità di accettazione del nuovo stato accettiamo la configurazione e passiamo a questa, altrimenti rimaniamo in quella attuale e procediamo con una nuova perturabazione
 
 
 SLIDE 11 ------------------------------------------

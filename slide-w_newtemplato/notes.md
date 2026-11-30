@@ -72,7 +72,7 @@ applicando questo al contesto del materiale in esame, il descrittore soap e l'en
 
 fissata una particolare configurazione (f), l'energia di ogni singolo atomo (E_i) è data in eq7 da una serie di coefficienti 
 (chiamati i pesi del modello) 
-che vengono determinati durante  l'addstramento
+che vengono determinati durante  l'addestramento
 che vengono scalati dalla funzione di kernerl che si occupa di confrontare l'abiente dell atomo (i) con tutti queli visti nella fase di training (m) 
 
 i dati di quantum Espresso vengono utilizzati come vincoli - nella fase di addestramento - per determinare i pesi del modello
@@ -81,15 +81,15 @@ da questo poi viene ricostruita l'energia del frame intero
 
 SLIDE 08 ------------------------------------------
 
-presentiamo adesso tre tecniche di simulazione - la primatesta e ognuna delle successive viene introdotta per tentare di risolvere i proplemi che si riscontrano nei risultati 
+presentiamo adesso tre tecniche di simulazione - la prima testa e ognuna delle successive viene introdotta per tentare di risolvere i proplemi che si riscontrano nei risultati 
 spiegheremo di volta in volta il motivo della loro introduzione e le problematiche emerse
 
-la prima tipologia è un simulazione nve, dove vengono conservate il numero di particelle, il volume e l'energia
+la prima tipologia è un simulazione nve, dove vengono conservati il numero di particelle, il volume e l'energia
 questa prima simulazione serve come test di base per verificare i risultati prodotti dal potenziale
 
 SLIDE 09 ------------------------------------------
 
-questa seconda tecnica ha ancora come base una nve a cui pero viene addizionato il potenziale di ziegler-biersak-littmark per gestire le interazioni a corto raggio
+questa seconda tecnica ha ancora come base una nve a cui però viene addizionato il potenziale di ziegler-biersak-littmark per gestire le interazioni a corto raggio
 
 si tratta fondamentalmente di un potenziale repulsivo di tipo coulombiano a cui viene applicata una funzione di schermatura - detta funzione di schermatura universale - che rappresenta appunto la schermatura prodotta dalla nuvola elettronica
 questa è data da misure empiriche e viene adattata alla grandezza degli atomi in esame
@@ -97,7 +97,7 @@ per la nosta implementazione abbiamo aggiunto una funzione di smoothing allo sco
 
 SLIDE 10 ------------------------------------------
 
-la simulazione di tipo monte cvarlo con algoritmo di metropoli passa da una classica dinamica molecolare all'esplorazione dello spaizio delle configurazioni del sistema (3n)
+la simulazione di tipo monte carlo con algoritmo di metropoli passa da una classica dinamica molecolare all'esplorazione dello spaizio delle configurazioni del sistema (3n)
 in questo spazio sono ovviamente inclusi anche i risultati di una dinamica molecolare
 
 ad ogni configurazione associamo una probabilità che il sistema si trovi in essa tramite la distribuzione di boltzmann
@@ -127,7 +127,7 @@ possiamo in questa slide osservare un parity plot sia per le energie che per le 
 notiamo che i dati di training portano ad un ottimo accordo mentre per il set di test possiamo notare una lieve discrepanza per quanto riguarda le energia 
 le forze risultano in buon accordo in entrambi i casi
 
-vogliamo far notare che non abbiamo potuto addestrare un potenziale particolarmente descritto, per ragioni di tipo computazionale abbiamo limitato sia la risoluzione delle funzioni di base con cui descriviamo gli ambienti, sia il numero si punti nelle operazioni di training
+vogliamo far notare che non abbiamo potuto addestrare un potenziale particolarmente descrittivo, per ragioni di tipo computazionale abbiamo limitato sia la risoluzione delle funzioni di base con cui descriviamo gli ambienti, sia il numero di punti nelle operazioni di training
 questo limita molto il range dove il potentiale da risultati fisici e presumiamo sia la principale causa di problemi
 
 
